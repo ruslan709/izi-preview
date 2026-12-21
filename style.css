@@ -1,0 +1,222 @@
+/* Сайт ИЗИ — в стиле poddonvdush.ru: графит, золото, светлый фон */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',sans-serif;background:#f6f4f1;color:#26282c;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+button,input,select{font:inherit}
+[id]{scroll-margin-top:86px}
+.wrap{max-width:1240px;margin:0 auto;padding:0 24px}
+.sec{padding:88px 0}
+.sec--white{background:#fff}.sec--sand{background:#efece6}.sec--dark{background:#26282c;color:#f3f1ed}
+.h2{font:800 clamp(32px,3.6vw,48px)/1.06 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em;margin-bottom:24px}
+.text,.lead{font-size:21px;line-height:1.6;color:#54524e;max-width:900px}
+.lead{font-size:24px;font-weight:700;color:#26282c;margin-bottom:12px}
+
+/* --- кнопки --- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:14px 26px;border:0;border-radius:14px;background:#e3b27f;color:#1d1e21;font-weight:800;font-size:16px;cursor:pointer;text-decoration:none;transition:background .2s,transform .2s;box-shadow:0 14px 28px -16px rgba(120,80,30,.7)}
+.btn:hover{background:#f1c898;transform:translateY(-2px)}
+.btn--big{min-height:68px;padding:18px 30px;font:800 20px/1.15 'Bricolage Grotesque',sans-serif;border-radius:18px}
+.btn--sm{min-height:44px;padding:10px 18px;font-size:14px;border-radius:10px;box-shadow:none}
+.btn--light{background:#fff}.btn--light:hover{background:#f6efe6}
+.btn:focus-visible,a:focus-visible,button:focus-visible,.gal:focus-visible{outline:3px solid #b8895a;outline-offset:3px}
+
+/* --- шапка (закреплена) --- */
+.hdr{position:sticky;top:0;z-index:50;background:rgba(246,244,241,.92);backdrop-filter:blur(12px);border-bottom:1px solid #e6e2dc}
+.hdr-in{display:flex;align-items:center;gap:22px;min-height:72px}
+.logo{display:flex;align-items:center;gap:12px;color:#26282c;text-decoration:none;margin-right:auto}
+.logo img{height:36px;width:auto}
+.logo span{display:flex;flex-direction:column;line-height:1.1;padding-left:12px;border-left:1px solid #ddd6cc}
+.logo b{font:700 15px 'Bricolage Grotesque',sans-serif}.logo i{font-style:normal;font-size:12px;color:#8a8782}
+.hdr-nav{display:flex;gap:6px}
+.hdr-nav a{padding:8px 12px;border-radius:100px;color:#54524e;font-weight:600;font-size:15px;text-decoration:none}
+.hdr-nav a:hover{background:#ebe6de;color:#26282c}
+.hdr-tel{font:800 17px 'Bricolage Grotesque',sans-serif;color:#26282c;text-decoration:none;white-space:nowrap}
+
+/* --- первый экран --- */
+.hero{background:radial-gradient(70% 90% at 78% 40%,#fff 0,#f3f0eb 55%,#ebe6de 100%);overflow:clip}
+.hero-in{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.25fr);gap:40px;align-items:center;min-height:clamp(560px,calc(100svh - 72px),860px);padding-top:40px;padding-bottom:40px}
+.hero h1{font:800 clamp(40px,4.6vw,72px)/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.03em;margin-bottom:30px}
+.call{display:inline-flex;align-items:center;gap:16px;padding:10px 26px 10px 10px;margin-bottom:18px;border-radius:22px;background:#26282c;color:#fff;text-decoration:none;box-shadow:0 18px 36px -18px rgba(0,0,0,.6)}
+.call svg{width:60px;height:60px;padding:16px;border-radius:15px;background:#e3b27f;color:#1d1e21;flex:none}
+.call b{font:800 clamp(30px,2.8vw,44px)/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.03em;white-space:nowrap}
+.call i{font-style:normal}.call i+i{margin-left:.2em}
+.hero-text .btn--big{display:flex;width:max-content;max-width:100%}
+/* сцена: эталонный поддон, на который по очереди ложится плитка */
+.stage{position:relative;aspect-ratio:1280/911;scale:1.12;transform-origin:40% 50%;mix-blend-mode:multiply}
+.stage-in{position:absolute;inset:0;isolation:isolate}
+.stage img{position:absolute;inset:0;width:100%;height:100%}
+.stage-l{clip-path:inset(0 100% 0 0);animation:lay 20s calc(var(--i)*5s) infinite}
+@keyframes lay{0%{clip-path:inset(0 100% 0 0);opacity:1}7%{clip-path:inset(0 0 0 0);opacity:1}21%{clip-path:inset(0 0 0 0);opacity:1}25%,100%{clip-path:inset(0 0 0 0);opacity:0}}
+.stage-cap{position:absolute;left:4%;bottom:4%;padding:9px 16px;border-radius:100px;background:#26282c;color:#fff;font-weight:700;font-size:15px;opacity:0;animation:cap 20s calc(var(--i)*5s) infinite}
+@keyframes cap{0%,4%{opacity:0}8%,21%{opacity:1}24%,100%{opacity:0}}
+
+/* --- модель и партнёры --- */
+.kicker{font-size:22px;font-weight:700;color:#946638}
+.model{font:800 clamp(44px,5vw,72px)/1 'Bricolage Grotesque',sans-serif;letter-spacing:-.03em;margin:8px 0 34px}
+.ideal{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.photo{border-radius:26px;background:#fff;border:1px solid #ece6dc;padding:12px}
+.photo img{display:block;width:100%;height:auto}
+.partner{display:flex;align-items:center;justify-content:space-between;gap:30px;margin-top:40px;padding:36px 40px;border-radius:28px;background:#26282c;color:#fff}
+.partner p{max-width:30em;font:800 clamp(22px,2.2vw,30px)/1.25 'Bricolage Grotesque',sans-serif}
+
+/* --- «Забудьте про заливку» --- */
+.strike{position:relative}
+.strike::after{content:"";position:absolute;left:-2px;right:-2px;top:55%;height:3px;border-radius:2px;background:#c8452f;transform:scaleX(0);transform-origin:0 50%;transition:transform .7s .5s ease}
+.lead.in .strike::after,html:not(.anim) .strike::after{transform:scaleX(1)}
+.bento{display:grid;grid-template-columns:1.3fr 1fr 1fr;grid-auto-rows:minmax(230px,auto);gap:18px;margin-top:40px}
+.bt{position:relative;isolation:isolate;overflow:hidden;display:flex;flex-direction:column;justify-content:flex-end;padding:30px;border-radius:26px;color:#fff}
+.bt p{font-size:23px;line-height:1.3;font-weight:700}
+.bt-photo{grid-row:span 2}
+.bt-photo img{position:absolute;z-index:-2;inset:0;width:100%;height:100%;object-fit:cover}
+.bt-photo::before{content:"";position:absolute;z-index:-1;inset:0;background:linear-gradient(rgba(20,20,22,.05),rgba(20,20,22,.5) 45%,rgba(20,20,22,.9))}
+.bt-water{background:radial-gradient(120% 90% at 85% 0,#67b7d8,transparent 60%),linear-gradient(160deg,#2c7fa8,#14506f)}
+.bt-water svg{width:84px;height:84px;margin-bottom:auto;align-self:flex-end}
+.bt-num{background:#17181b}
+.bt-num b{display:block;margin-top:6px;font:800 clamp(52px,5vw,78px)/.95 'Bricolage Grotesque',sans-serif;letter-spacing:-.04em;color:#e3b27f}
+.bt-num--light{background:#fff;color:#26282c;border:1px solid #e0d9cf}.bt-num--light b{color:#99693b}
+.bt-num--gold{background:#b07a45}.bt-num--gold b{color:#fff}
+
+/* --- галерея --- */
+.sec-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:24px}
+.sec-head .h2{margin:0}
+.gal-nav{display:flex;align-items:center;gap:12px}
+.gal-btn{width:56px;height:56px;border:0;border-radius:16px;background:#26282c;color:#fff;font-size:30px;line-height:1;cursor:pointer}
+.gal-btn:hover{background:#3a3c42}
+.gal-count{min-width:64px;text-align:center;font-weight:800;font-size:18px}
+.gal{display:flex;gap:0;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;border-radius:28px}
+.gal::-webkit-scrollbar{display:none}
+.slide{position:relative;flex:0 0 100%;scroll-snap-align:start;border-radius:28px;background:#fff;border:1px solid #ece6dc;overflow:hidden}
+.slide img{display:block;width:100%;height:auto;max-height:76svh;object-fit:contain}
+.slide figcaption{position:absolute;left:22px;bottom:22px;padding:10px 18px;border-radius:100px;background:#26282c;color:#fff;font-weight:800;font-size:17px}
+.gal-dots{display:flex;justify-content:center;gap:10px;margin-top:20px}
+.gal-dots button{width:12px;height:12px;padding:0;border:0;border-radius:100px;background:#cfc8bb;cursor:pointer;transition:width .3s,background .3s}
+.gal-dots button.on{width:36px;background:#99693b}
+
+/* --- монтаж: труба со стыками (как на основном сайте) --- */
+.pipe{position:relative;list-style:none;display:grid;gap:20px;max-width:900px;--j:68px}
+.pipe li{position:relative;display:grid;grid-template-columns:var(--j) minmax(0,1fr);gap:24px;align-items:center;min-height:88px}
+.pipe li:not(:last-child)::before,.pipe li:not(:first-child)::after{content:"";position:absolute;left:calc(var(--j)/2 - 9px);width:18px;background:linear-gradient(90deg,#51778f,#b9dcec 38%,#79a5c2 60%,#476b82)}
+.pipe li:not(:last-child)::before{top:50%;bottom:-28px}
+.pipe li:not(:first-child)::after{top:0;bottom:50%}
+.joint{position:relative;z-index:1;display:grid;place-items:center;width:var(--j);height:var(--j);border-radius:20px;background:#26282c;border:5px solid #efece6;color:#fff;font:800 28px/1 'Bricolage Grotesque',sans-serif}
+.pipe p{position:relative;z-index:1;font-size:25px;line-height:1.35;font-weight:600}
+.pipe-last{padding:22px 26px 22px 0}
+.pipe-last p{color:#fff;font-weight:800}
+.pipe .pipe-last::before{content:"";position:absolute;inset:0 0 0 calc(var(--j)/2);border-radius:26px;background:linear-gradient(120deg,#14506f,#3f9cc4);z-index:0;top:0;bottom:0;width:auto}
+.pipe-last .joint{background:#1f6f98}
+.schemes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:48px}
+.scheme{border-radius:22px;overflow:hidden;background:#fff;border:1px solid #ddd6cb}
+.scheme img{display:block;width:100%;height:auto}
+.scheme figcaption{padding:16px 20px;font-weight:800;font-size:18px}
+
+/* --- размеры и цены --- */
+.prices{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:start}
+.sizes{list-style:none;display:grid;gap:14px}
+.sizes li{display:flex;flex-direction:column;gap:6px;padding:22px 26px;border-radius:22px;border:2px solid #ddd6cb;background:#fff}
+.sizes span{font-size:20px;font-weight:600;color:#6b6862}
+.sizes b{font:800 34px/1.05 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em}
+.kp-card{display:grid;gap:20px}
+.kp-card .btn{width:100%}
+.cut{display:flex;gap:22px;align-items:center;padding:28px;border:3px dashed #b8895a;border-radius:24px}
+.cut svg{flex:none;width:70px;height:70px;color:#99693b}
+.cut p{font-size:21px;line-height:1.45}
+
+/* --- слив --- */
+.drain{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.drain-pic{background:#fff;border:1px solid #e0d9cf;border-radius:26px;padding:22px}
+.drain-pic img{display:block;width:100%;height:auto}
+.drain-pic figcaption{margin-top:10px;text-align:center;font-size:16px;color:#6b6862}
+.dims{list-style:none;display:grid;gap:12px}
+.dims li{display:flex;align-items:baseline;gap:18px;padding:18px 24px;border-radius:20px;background:#26282c;color:#fff}
+.dims b{flex:none;min-width:5.6em;font:800 34px/1 'Bricolage Grotesque',sans-serif;color:#e3b27f}
+.dims span{font-size:20px}
+
+/* --- производство и доставка --- */
+.ship{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:48px;align-items:center}
+.ship-big{font:800 clamp(30px,3.4vw,46px)/1.1 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em;margin-bottom:20px}
+.ship-text{font-size:22px;line-height:1.5;color:#c4c0b9}
+.stock{display:inline-flex;align-items:center;gap:12px;margin-top:26px;padding:12px 20px;border-radius:100px;background:#2f7d4f;font-weight:800;font-size:19px}
+.stock span{width:12px;height:12px;border-radius:50%;background:#9be7b5;box-shadow:0 0 0 4px rgba(155,231,181,.3)}
+.ship-card{display:grid;gap:18px;padding:32px;border-radius:28px;background:#fff;color:#26282c}
+.ship-card p{font:800 24px/1.3 'Bricolage Grotesque',sans-serif}
+.call--dark{margin:0;width:max-content;max-width:100%}
+.ship-card .btn{width:100%}
+
+/* --- документы --- */
+.docs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.doc{display:flex;flex-direction:column;padding:18px 18px 22px;border-radius:26px;background:#f6f4f1;border:1.5px solid #e0d9cf;color:#26282c;text-decoration:none;transition:border-color .2s,transform .2s}
+.doc:hover{border-color:#99693b;transform:translateY(-3px)}
+.doc img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:14px;margin-bottom:16px;background:#fff}
+.doc b{font:800 22px/1.15 'Bricolage Grotesque',sans-serif}
+.doc span{margin-top:6px;font-size:15px;color:#6b6862}
+.doc i{margin-top:auto;padding-top:14px;font-style:normal;font-weight:800;color:#99693b}
+
+/* --- подвал, мессенджеры --- */
+.ftr{background:#1e1f23;color:#a6a39d;padding:40px 0 110px}
+.ftr-in{display:grid;gap:10px;font-size:14px}
+.ftr img{height:36px;width:auto;margin-bottom:8px}
+.ftr a{color:#e3b27f;text-decoration:none}
+.ftr-note{color:#6b6862}
+.msgr{position:fixed;right:18px;bottom:18px;z-index:40;display:grid;gap:12px}
+.msgr a{display:block;width:54px;height:54px;border-radius:50%;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.28)}
+.msgr img{display:block;width:100%;height:100%}
+
+/* --- всплывающая форма --- */
+.modal{position:fixed;z-index:100;inset:0;display:grid;place-items:center;padding:16px;background:rgba(18,19,22,.62);backdrop-filter:blur(4px)}
+.modal[hidden]{display:none}
+.modal-box{position:relative;width:min(500px,100%);max-height:calc(100svh - 32px);overflow:auto;padding:40px 32px 28px;border-radius:26px;background:#fff;animation:pop .25s ease-out}
+@keyframes pop{from{opacity:0;transform:translateY(18px) scale(.97)}}
+.modal-x{position:absolute;top:12px;right:12px;width:44px;height:44px;border:0;border-radius:12px;background:#f1ede6;font-size:28px;line-height:1;cursor:pointer}
+.modal h3{font:800 26px/1.15 'Bricolage Grotesque',sans-serif;margin:0 40px 20px 0}
+.modal label{display:grid;gap:6px;margin-bottom:14px;font-size:14px;font-weight:700;color:#6f6c66}
+.modal input,.modal select{width:100%;padding:14px 16px;border:1.5px solid #e0dbd2;border-radius:12px;font-size:16px;color:#26282c;background:#fff}
+.modal input:focus,.modal select:focus{outline:none;border-color:#b8895a}
+.only-kp{display:none!important}.is-kp .only-kp{display:grid!important}
+.hint{margin:-6px 0 14px;font-size:13px;color:#8a8782}
+.modal .btn{width:100%;margin-top:6px}
+.err{margin-top:12px;color:#c0392b;font-size:14px;text-align:center}
+.agree{margin-top:12px;font-size:12px;color:#a09c95;text-align:center}.agree a{color:#a3784c}
+
+/* --- плавное появление (только если скрипт включил .anim) --- */
+.anim :is(.h2,.text,.lead,.bento,.pipe,.schemes,.prices,.ideal,.partner,.drain,.ship,.docs,.gal):not(.in){opacity:0}
+.anim .in{animation:rise .7s ease-out backwards}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+
+/* --- адаптив --- */
+@media(max-width:1080px){.hdr-nav{display:none}}
+@media(max-width:980px){
+  .hero-in{grid-template-columns:minmax(0,1fr);gap:16px;min-height:0;padding-top:30px}
+  .ideal,.prices,.drain,.ship{grid-template-columns:minmax(0,1fr);gap:28px}
+  .partner{flex-direction:column;align-items:stretch}
+  .bento{grid-template-columns:1fr 1fr}.bt-photo{grid-column:1/-1;grid-row:auto;min-height:300px}
+  .schemes{grid-template-columns:minmax(0,1fr)}
+  .docs{grid-template-columns:minmax(0,1fr)}
+  .doc{display:grid;grid-template-columns:96px minmax(0,1fr);gap:4px 16px}.doc img{grid-row:1/4;margin:0}
+}
+@media(max-width:640px){
+  .wrap{padding:0 16px}.sec{padding:56px 0}
+  .hdr-in{gap:10px;min-height:64px}.logo span{display:none}.hdr-tel{display:none}
+  .btn--sm{font-size:13px;padding:10px 12px}
+  .hero h1{font-size:34px;margin-bottom:20px}
+  .call{gap:12px;padding:6px 18px 6px 6px;border-radius:16px;margin-bottom:14px}.call svg{width:44px;height:44px;padding:11px;border-radius:11px}.call b{font-size:24px}
+  .btn--big{min-height:60px;font-size:18px;width:100%}
+  .hero-text .btn--big{width:100%}
+  .text,.ship-text{font-size:19px}.lead{font-size:21px}.kicker{font-size:19px}
+  .partner{padding:26px 22px}
+  .bento{grid-template-columns:minmax(0,1fr);grid-auto-rows:auto}.bt{min-height:190px;padding:24px}.bt p{font-size:21px}
+  .sec-head{flex-direction:column;align-items:flex-start}
+  .gal-btn{width:48px;height:48px}
+  .slide figcaption{left:12px;bottom:12px;font-size:14px;padding:8px 14px}
+  .pipe{--j:54px;gap:14px}.pipe li{gap:16px;min-height:72px}.joint{font-size:23px;border-radius:15px;border-width:4px}.pipe p{font-size:20px}
+  .sizes b{font-size:28px}.sizes span{font-size:17px}
+  .cut{flex-direction:column;align-items:flex-start;padding:22px}.cut p{font-size:19px}
+  .dims b{font-size:27px}.dims span{font-size:17px}
+  .ship-card{padding:22px}.ship-card p{font-size:21px}
+  .modal{align-items:end;padding:0}.modal-box{width:100%;max-height:92svh;border-radius:24px 24px 0 0;padding:34px 20px 24px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .stage-l,.stage-cap{animation:none}.stage-l[style*="--i:0"]{clip-path:none}
+  .stage-cap[style*="--i:0"]{opacity:1}
+  .modal-box{animation:none}
+}
