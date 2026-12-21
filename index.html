@@ -8,7 +8,7 @@
 <title>Душевой поддон под отделку ИЗИ — ДАПЮ</title>
 <meta name="description" content="Готовые душевые поддоны под плитку и кварцвинил ИЗИ от производителя ДАПЮ. Для каркасных, модульных домов, бань и квартир. Коммерческое предложение для застройщиков и бригад.">
 <link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 
@@ -85,15 +85,15 @@
   <div class="wrap">
     <div class="sec-head"><h2 class="h2">Галерея готовых работ</h2>
       <div class="gal-nav"><button type="button" class="gal-btn" data-gal="-1" aria-label="Назад">‹</button><span class="gal-count" aria-live="polite">1 / 6</span><button type="button" class="gal-btn" data-gal="1" aria-label="Вперёд">›</button></div></div>
-    <div class="gal" tabindex="0" aria-label="Галерея: поддон ИЗИ в разной отделке">
+    <div class="gal-stage"><div class="gal" tabindex="0" aria-label="Галерея: поддон ИЗИ в разной отделке">
       <figure class="slide"><img src="assets/img/gallery/travertin.webp" width="1280" height="911" alt="Поддон ИЗИ, обклеенный травертином, лючок под плитку" loading="lazy"><figcaption>Травертин</figcaption></figure>
       <figure class="slide"><img src="assets/img/gallery/keramogranit.webp" width="1280" height="911" alt="Поддон ИЗИ, обклеенный бежевым керамогранитом" loading="lazy"><figcaption>Бежевый керамогранит</figcaption></figure>
       <figure class="slide"><img src="assets/img/gallery/grafit.webp" width="1280" height="911" alt="Поддон ИЗИ, обклеенный графитовым керамогранитом" loading="lazy"><figcaption>Графитовый керамогранит</figcaption></figure>
       <figure class="slide"><img src="assets/img/gallery/terrazzo.webp" width="1280" height="911" alt="Поддон ИЗИ, обклеенный плиткой терраццо" loading="lazy"><figcaption>Терраццо</figcaption></figure>
       <figure class="slide"><img src="assets/img/gallery/mramor.webp" width="1280" height="911" alt="Поддон ИЗИ, обклеенный коричневым мрамором" loading="lazy"><figcaption>Коричневый мрамор</figcaption></figure>
       <figure class="slide"><img src="assets/img/gallery/seryj.webp" width="1280" height="911" alt="Поддон ИЗИ, обклеенный серым керамогранитом" loading="lazy"><figcaption>Серый керамогранит</figcaption></figure>
-    </div>
-    <div class="gal-dots" aria-hidden="true"></div>
+    </div></div>
+    <div class="gal-dots"></div>
   </div>
 </section>
 
@@ -110,9 +110,16 @@
       <li class="pipe-last"><span class="joint">6</span><p>Наслаждаетесь водными процедурами.</p></li>
     </ol>
     <div class="schemes">
-      <figure class="scheme"><img src="assets/img/montazh-lagi.svg" alt="Схема: поддон на подиуме с лагами и фанерой" loading="lazy"><figcaption>Подиум с лагами и фанерой</figcaption></figure>
-      <figure class="scheme"><img src="assets/img/montazh-styazhka.svg" alt="Схема: поддон на стяжке" loading="lazy"><figcaption>Стяжка с прокладкой коммуникаций</figcaption></figure>
-      <figure class="scheme"><img src="assets/img/montazh-podium.svg" alt="Схема: поддон на подиуме из кирпичей" loading="lazy"><figcaption>Подиум из кирпичей либо блоков</figcaption></figure>
+      <div class="sch-tabs" role="tablist" aria-label="Варианты основания">
+        <button type="button" role="tab" class="on" aria-selected="true" data-sch="0"><i>01</i>Подиум с лагами и фанерой</button>
+        <button type="button" role="tab" aria-selected="false" data-sch="1"><i>02</i>Стяжка с прокладкой коммуникаций</button>
+        <button type="button" role="tab" aria-selected="false" data-sch="2"><i>03</i>Подиум из кирпичей либо блоков</button>
+      </div>
+      <div class="sch-view">
+        <img class="sch-pane on" src="assets/img/montazh-3d-lagi.svg" width="1000" height="780" alt="3D-схема: поддон ИЗИ на подиуме с лагами и фанерой — основание, 3 лаги, фанера, сифон, поддон, клей, плитка" loading="lazy">
+        <img class="sch-pane" src="assets/img/montazh-3d-styazhka.svg" width="1000" height="780" alt="3D-схема: поддон ИЗИ на стяжке с трубой к сливу" loading="lazy">
+        <img class="sch-pane" src="assets/img/montazh-3d-kirpich.svg" width="1000" height="780" alt="3D-схема: поддон ИЗИ на подиуме из кирпичей либо блоков" loading="lazy">
+      </div>
     </div>
   </div>
 </section>
@@ -207,6 +214,6 @@
   </div>
 </div>
 
-<script src="app.js?v=2"></script>
+<script src="app.js?v=4"></script>
 </body>
 </html>

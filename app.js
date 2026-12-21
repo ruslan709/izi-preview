@@ -76,8 +76,11 @@
     var count = document.querySelector('.gal-count');
     var dots = document.querySelector('.gal-dots');
     slides.forEach(function (_, i) {
-      var d = document.createElement('button');
-      d.type = 'button'; d.setAttribute('aria-label', 'Слайд ' + (i + 1));
+      var d = document.createElement('button'), im = slides[i].querySelector('img');
+      d.type = 'button';
+      d.innerHTML = '<span class="sw"></span><b></b>';
+      d.querySelector('.sw').style.backgroundImage = 'url("' + im.getAttribute('src') + '")';
+      d.querySelector('b').textContent = slides[i].querySelector('figcaption').textContent;
       d.addEventListener('click', function () { go(i); });
       dots.appendChild(d);
     });
@@ -108,6 +111,16 @@
     });
     sync();
   }
+
+  // ---------- схемы монтажа: вкладки ----------
+  var tabs = document.querySelectorAll('[data-sch]'), panes = document.querySelectorAll('.sch-pane');
+  tabs.forEach(function (t) {
+    t.addEventListener('click', function () {
+      var n = Number(t.getAttribute('data-sch'));
+      tabs.forEach(function (x, i) { x.classList.toggle('on', i === n); x.setAttribute('aria-selected', i === n ? 'true' : 'false'); });
+      panes.forEach(function (p, i) { p.classList.toggle('on', i === n); });
+    });
+  });
 
   // ---------- плавное появление блоков (без JS всё видно сразу) ----------
   if ('IntersectionObserver' in window && !(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches)) {
