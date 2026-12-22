@@ -115,6 +115,18 @@ body{counter-reset:h}
 .gal-dots .sw{flex:0 0 52px;height:52px;border-radius:12px;background:#ddd center/1100% no-repeat;background-position:55% 38%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.08)}
 .gal-dots b{font-size:14px;line-height:1.2;color:#26282c}
 
+/* --- в интерьере --- */
+.inter{margin-top:56px}
+.inter-h{font:800 clamp(24px,2.4vw,32px)/1.1 'Bricolage Grotesque',sans-serif;letter-spacing:-.02em;margin-bottom:18px}
+.inter-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:14px}
+.inter-grid figure{position:relative;border-radius:22px;overflow:hidden;background:#eee}
+.inter-grid figure:first-child{grid-row:span 2}
+.inter-grid img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.inter-grid figure:first-child img{aspect-ratio:auto}
+.inter-grid figure:hover img{transform:scale(1.04)}
+.inter-grid figcaption{position:absolute;left:14px;bottom:14px;padding:7px 14px;border-radius:100px;background:rgba(38,40,44,.82);color:#fff;font-weight:700;font-size:14px;backdrop-filter:blur(6px)}
+@media (max-width:760px){.inter-grid{grid-template-columns:1fr 1fr;grid-template-rows:none}.inter-grid figure:first-child{grid-column:span 2;grid-row:auto}.inter-grid figure:first-child img{aspect-ratio:4/3}.inter-grid figcaption{font-size:12px;left:8px;bottom:8px;padding:5px 10px}}
+
 /* --- монтаж: труба со стыками (как на основном сайте) --- */
 .pipe{position:relative;list-style:none;display:grid;gap:20px;max-width:900px;--j:68px}
 .pipe li{position:relative;display:grid;grid-template-columns:var(--j) minmax(0,1fr);gap:24px;align-items:center;min-height:88px}
